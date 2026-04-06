@@ -1,0 +1,35 @@
+test accuracy: 0.794 f1: 0.763
+
+# 0 label 0 | @TheEconomist Step one: get that mass murderer's portrait off the yuan.
+pred 1 P(disaster) 0.643
+mass 0.622
+get -0.294
+off 0.148
+off the 0.106
+the -0.054
+that -0.003
+anchor ['mass'] 0.96
+
+# 1 label 0 | Ted Cruz fires back at Jeb &amp; Bush: ÛÏWe lose because of Republicans like Jeb &amp; Mitt.Û [Video] -  http://t.co/
+pred 0 P(disaster) 0.436
+fires 0.272
+at 0.123
+jeb -0.089
+like -0.051
+of 0.047
+at jeb -0.026
+back at -0.026
+cruz fires -0.026
+anchor ['ted', 'jeb', 'republicans', 'like'] 0.927
+
+# 2 label 1 | How ÛÏLittle BoyÛ Affected the People In Hiroshima ÛÒ Eyewitness Testimonials http://t.co/mUAnfWcRW9
+pred 1 P(disaster) 0.834
+hiroshima 0.741
+in 0.331
+people 0.179
+affected 0.15
+eyewitness -0.144
+the people 0.118
+in hiroshima 0.092
+how -0.068
+anchor ['hiroshima'] 1.0
