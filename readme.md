@@ -32,5 +32,3 @@ src/
         ->shap_explain.py    # SHAP word scores
         ->text_anchor.py     # simplified anchor search
 ```
-
-# xAI---SHAP-and-Anchors
